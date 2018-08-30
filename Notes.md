@@ -1,0 +1,2 @@
+- Check if CMYK colors can have dither/null flag -- they don't seem to have the same length as RGB colors.
+- 
